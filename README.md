@@ -10,7 +10,6 @@ Desenvolvedora Full Stack com mais de 10 anos de experiência em operações fin
  
 Lidero o desenvolvimento técnico e de produto do **[TryCatch For Match](https://github.com/TryCatch-ForMatch/trycatch)**, plataforma open source em desenvolvimento que conecta desenvolvedores iniciantes a projetos colaborativos reais. Atuo desde a arquitetura e modelagem de dados até a governança do repositório, com GitFlow, CI/CD, testes automatizados e documentação orientada à contribuição.
  
-Meu diferencial não é só a stack é **entender o negócio por dentro**: sei o que é um fechamento financeiro, um processo de compras, um gargalo operacional. Isso muda como leio um requisito, estruturo uma API e priorizo o que realmente importa.
 
 🎓 **Pós-graduação em Engenharia de Software** (IESB)
 
