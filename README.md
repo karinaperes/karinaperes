@@ -12,7 +12,9 @@ Lidero o desenvolvimento técnico e de produto do **[TryCatch For Match](https:/
  
 Meu diferencial não é só a stack é **entender o negócio por dentro**: sei o que é um fechamento financeiro, um processo de compras, um gargalo operacional. Isso muda como leio um requisito, estruturo uma API e priorizo o que realmente importa.
 
-🎓 Cursando **Pós-graduação em Engenharia de Software** (IESB) · **Análise de Dados com Python e SQL** (Senai)
+🎓 **Pós-graduação em Engenharia de Software** (IESB)
+
+💻 **Análise de Dados com Python e SQL** (Senai)
 
 🏅 **AWS Certified Cloud Practitioner**
 
